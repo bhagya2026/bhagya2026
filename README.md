@@ -31,8 +31,7 @@
 ---
 
 ## 📊 GitHub Stats
-![Bhagya's GitHub stats](https://github-readme-stats.vercel.app/api?username=bhagya2026&show_icons=true&theme=tokyonight)
-
+![Bhagya's GitHub stats](https://github-readme-stats.vercel.app/api?username=bhagya2026&show_icons=true&theme=tokyonight&count_private=true)
 ---
 
 💡 *Always learning, always building.*
