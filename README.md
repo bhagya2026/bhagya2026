@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Bhagya 👋
 
-<!--
-**bhagya2026/bhagya2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Final Year Student  
+🔒 Cybersecurity & Machine Learning Enthusiast  
+🚀 Built [PhishShield](https://github.com/bhagya2026/Phishing-detection) — AI-powered Phishing Detection System
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured Projects
+- **[PhishShield](https://github.com/bhagya2026/Phishing-detection)** — Real-time phishing website detection using Random Forest
