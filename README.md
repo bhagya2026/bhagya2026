@@ -17,12 +17,26 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 
 ---
 
 ## 📌 My Projects
 
+### 🤖 AITS AI Assistant
+
+[**AITS-AI-Assistant**](https://github.com/bhagya2026/AITS-AI-Assistant)
+
+An AI-powered college website chatbot developed using Django for a fictional institution, Aadhya Institute of Technology and Sciences (AITS).
+
+The project combines a college knowledge base, AI integration, database-driven retrieval, validation, security measures, and a database fallback when the AI service is unavailable.
+
+**Technologies:** Python, Django, SQLite, HTML, CSS, JavaScript, OpenAI API
+
+---
+
 ### 🪙 Coin Detection and Counting
+
 [**Coin_Detection_Project**](https://github.com/bhagya2026/Coin_Detection_Project)
 
 A Digital Image Processing project for detecting and counting coins in images using techniques such as Hough Circle Detection, Watershed Segmentation, Otsu Thresholding, morphology, and distance transformation.
@@ -32,6 +46,7 @@ A Digital Image Processing project for detecting and counting coins in images us
 ---
 
 ### ✍️ Handwritten Medical Prescription Recognition
+
 [**Handwritten-Medical-Prescription-ML**](https://github.com/bhagya2026/Handwritten-Medical-Prescription-ML)
 
 A machine learning project exploring the recognition of handwritten medical prescription images using image preprocessing, HOG features, and SVM classification.
@@ -41,6 +56,7 @@ A machine learning project exploring the recognition of handwritten medical pres
 ---
 
 ### 🩸 Blood Bank Management System
+
 [**Blood-bank-management-system**](https://github.com/bhagya2026/Blood-bank-management-system)
 
 A web-based Blood Bank Management System developed as an academic project for managing donors, patients, blood inventory, blood requests, and blood issue records.
@@ -50,6 +66,7 @@ A web-based Blood Bank Management System developed as an academic project for ma
 ---
 
 ### 💳 ATM Simulator
+
 [**atm-simulator-java**](https://github.com/bhagya2026/atm-simulator-java)
 
 A Java-based ATM simulator created to practice object-oriented programming concepts and basic banking operations through console-based interaction.
@@ -59,6 +76,7 @@ A Java-based ATM simulator created to practice object-oriented programming conce
 ---
 
 ### 🏧 ATM Mechanism
+
 [**ATM-Mechanism**](https://github.com/bhagya2026/ATM-Mechanism)
 
 A web-based ATM interface demonstrating basic ATM operations and transaction logic using JavaScript.
@@ -68,6 +86,7 @@ A web-based ATM interface demonstrating basic ATM operations and transaction log
 ---
 
 ### 🧮 Neon Calculator
+
 [**Neon-Calculator**](https://github.com/bhagya2026/Neon-Calculator)
 
 A simple calculator project with a neon-themed user interface, created to practice front-end web development.
@@ -77,6 +96,7 @@ A simple calculator project with a neon-themed user interface, created to practi
 ---
 
 ### 📝 Quiz App
+
 [**quiz-app**](https://github.com/bhagya2026/quiz-app)
 
 An interactive quiz application created to practice web design and front-end development concepts.
@@ -104,6 +124,7 @@ Computer Science & Mathematics
 - Computer Vision
 - Digital Image Processing
 - Git & GitHub
+- Django
 
 ---
 
@@ -111,7 +132,7 @@ Computer Science & Mathematics
 
 | Metric | Details |
 |---|---|
-| **Project Repositories** | 7 |
+| **Project Repositories** | 8 |
 | **GitHub Profile** | [bhagya2026](https://github.com/bhagya2026) |
 | **Focus Areas** | AI, Computer Vision, Web & Java Projects |
 
@@ -119,6 +140,6 @@ Computer Science & Mathematics
 
 ## 💡 My Approach
 
-I am continuously learning by creating small academic and personal projects, experimenting with different technologies, and improving my programming skills step by step.
+I am continuously learning by creating academic and personal projects, experimenting with different technologies, and improving my programming skills step by step.
 
 > **Always learning, always building. 🚀**
